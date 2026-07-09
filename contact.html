@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — One Can</title>
+  <meta name="description" content="Get in touch with the One Can movement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="o">O</span>NE CAN</a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Focus Areas</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a class="nav-cta" href="get-involved.html">Join Our Movement</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1>Talk <span class="spark">to us.</span></h1>
+      <p class="lede">Have a question, an idea, or a way to help? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cards">
+        <div class="card"><div class="dot"></div><h3>Email</h3><p><a href="mailto:onecan@gmail.com">onecan@gmail.com</a></p></div>
+        <div class="card"><div class="dot"></div><h3>Location</h3><p>[City, Country]</p></div>
+        <div class="card"><div class="dot"></div><h3>Social</h3><p>[Facebook · Instagram · X links]</p></div>
+      </div>
+      <p class="todo">TODO: confirm the real email, add your city/country, and link real social pages.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2>Send a message</h2>
+      <form class="simple">
+        <label for="c-name" class="form-note">Name</label>
+        <input id="c-name" type="text" required />
+        <label for="c-email" class="form-note">Email</label>
+        <input id="c-email" type="email" required />
+        <label for="c-msg" class="form-note">Message</label>
+        <textarea id="c-msg" rows="5" required></textarea>
+        <button class="btn btn-yellow" type="submit">Send message</button>
+        <p class="form-note">TODO: connect to Formspree (free) — create a form at formspree.io and set this form's action to your endpoint.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-tag">One Can, We All Can</div>
+    <div>© <span id="year"></span> One Can · <a href="mailto:onecan@gmail.com">onecan@gmail.com</a></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
