@@ -33,4 +33,4 @@ Just open `index.html` in a browser — no build step required.
 
 ## Contact
 
-📧 [onecan@gmail.com](mailto:onecan@gmail.com)
+📧 [Onecan425@gmail.com](mailto:Onecan425@gmail.com)
